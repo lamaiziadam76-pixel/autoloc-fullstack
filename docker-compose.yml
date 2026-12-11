@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: autoloc-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: autoloc
+      POSTGRES_PASSWORD: autoloc_secret
+      POSTGRES_DB: autoloc_db
+    ports:
+      - "5432:5432"
+
+  mongodb:
+    image: mongo:8
+    container_name: autoloc-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"

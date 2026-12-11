@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme {
+  --color-brand-900: #0f172a;
+  --color-brand-500: #0284c7;
+  --color-surface: #f8fafc;
+  --font-sans: "Segoe UI", Arial, sans-serif;
+}
+body { @apply bg-surface text-slate-700 antialiased; }
